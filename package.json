@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@ant-design/icons": "^6.1.0",
+    "antd": "^5.27.6",
+    "axios": "^1.13.0",
+    "dayjs": "^1.11.18",
+    "framer-motion": "^12.23.24",
+    "plotly.js": "^3.1.2",
+    "react-plotly.js": "^2.6.0",
+    "recharts": "^3.3.0"
+  }
+}

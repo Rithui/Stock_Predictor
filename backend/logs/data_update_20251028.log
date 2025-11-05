@@ -1,0 +1,282 @@
+2025-10-28 15:15:53,873 - INFO - ====================================================================================================
+2025-10-28 15:15:53,873 - INFO - DAILY STOCK DATA UPDATE - NSE INDIA IT SECTOR
+2025-10-28 15:15:53,873 - INFO - ====================================================================================================
+2025-10-28 15:15:53,873 - INFO - Update Time: 2025-10-28 03:15:53 PM IST
+2025-10-28 15:15:53,873 - INFO - Today's Date: 2025-10-28
+2025-10-28 15:15:53,873 - INFO - Day of Week: Tuesday
+2025-10-28 15:15:53,961 - INFO - 
+2025-10-28 15:15:54,124 - INFO - 
+================================================================================
+2025-10-28 15:15:54,129 - INFO - ================================================================================
+2025-10-28 15:15:56,526 - INFO - 
+================================================================================
+2025-10-28 15:15:56,528 - INFO - ================================================================================
+2025-10-28 15:15:57,726 - INFO - 
+================================================================================
+2025-10-28 15:15:57,728 - INFO - ================================================================================
+2025-10-28 15:15:59,012 - INFO - 
+================================================================================
+2025-10-28 15:15:59,012 - INFO - ================================================================================
+2025-10-28 15:16:00,211 - INFO - 
+================================================================================
+2025-10-28 15:16:00,213 - INFO - ================================================================================
+2025-10-28 15:16:01,412 - INFO - 
+====================================================================================================
+2025-10-28 15:16:01,412 - INFO - TODAY'S DATA STATUS (2025-10-28)
+2025-10-28 15:16:01,412 - INFO - ====================================================================================================
+2025-10-28 15:16:01,412 - INFO - Symbols with today's data: 0/5
+2025-10-28 15:16:01,418 - INFO - 
+====================================================================================================
+2025-10-28 15:16:01,418 - INFO - UPDATING CSV FILE
+2025-10-28 15:16:01,418 - INFO - ====================================================================================================
+2025-10-28 15:16:01,751 - ERROR - Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1596, in safe_sort
+    sorter = values.argsort()
+             ^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 57, in _wrapfunc
+    return bound(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\arrays\categorical.py", line 449, in __init__
+    codes, categories = factorize(values, sort=True)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 802, in factorize
+    uniques, codes = safe_sort(
+                     ^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1608, in safe_sort
+    ordered = _sort_mixed(values)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1667, in _sort_mixed
+    num_argsort = np.argsort(values[num_pos])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<__array_function__ internals>", line 200, in argsort
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 1146, in argsort
+    return _wrapfunc(a, 'argsort', axis=axis, kind=kind, order=order)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 66, in _wrapfunc
+    return _wrapit(obj, method, *args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 43, in _wrapit
+    result = getattr(asarray(obj), method)(*args, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\Desktop\Minor project\Major-1\backend\update_daily_data.py", line 251, in <module>
+    success = update_stock_data_daily()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\Desktop\Minor project\Major-1\backend\update_daily_data.py", line 196, in update_stock_data_daily
+    combined_df = combined_df.sort_values(['Symbol', 'Date'])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\frame.py", line 6938, in sort_values
+    indexer = lexsort_indexer(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\sorting.py", line 373, in lexsort_indexer
+    cat = Categorical(k, ordered=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\arrays\categorical.py", line 455, in __init__
+    raise TypeError(
+TypeError: 'values' is not ordered, please explicitly specify the categories order by passing in a categories argument.
+
+2025-10-28 15:23:02,251 - INFO - ====================================================================================================
+2025-10-28 15:23:02,257 - INFO - DAILY STOCK DATA UPDATE - NSE INDIA IT SECTOR
+2025-10-28 15:23:02,257 - INFO - ====================================================================================================
+2025-10-28 15:23:02,257 - INFO - Update Time: 2025-10-28 03:23:02 PM IST
+2025-10-28 15:23:02,257 - INFO - Today's Date: 2025-10-28
+2025-10-28 15:23:02,257 - INFO - Day of Week: Tuesday
+2025-10-28 15:23:02,259 - INFO - 
+2025-10-28 15:23:02,350 - INFO - 
+================================================================================
+2025-10-28 15:23:02,350 - INFO - ================================================================================
+2025-10-28 15:23:05,093 - INFO - 
+================================================================================
+2025-10-28 15:23:05,095 - INFO - ================================================================================
+2025-10-28 15:23:06,400 - INFO - 
+================================================================================
+2025-10-28 15:23:06,414 - INFO - ================================================================================
+2025-10-28 15:23:07,937 - INFO - 
+================================================================================
+2025-10-28 15:23:07,943 - INFO - ================================================================================
+2025-10-28 15:23:09,246 - INFO - 
+================================================================================
+2025-10-28 15:23:09,247 - INFO - ================================================================================
+2025-10-28 15:23:10,684 - INFO - 
+====================================================================================================
+2025-10-28 15:23:10,684 - INFO - TODAY'S DATA STATUS (2025-10-28)
+2025-10-28 15:23:10,684 - INFO - ====================================================================================================
+2025-10-28 15:23:10,686 - INFO - Symbols with today's data: 2/5
+2025-10-28 15:23:10,691 - INFO - 
+====================================================================================================
+2025-10-28 15:23:10,691 - INFO - UPDATING CSV FILE
+2025-10-28 15:23:10,691 - INFO - ====================================================================================================
+2025-10-28 15:23:10,810 - ERROR - Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1596, in safe_sort
+    sorter = values.argsort()
+             ^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 57, in _wrapfunc
+    return bound(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\arrays\categorical.py", line 449, in __init__
+    codes, categories = factorize(values, sort=True)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 802, in factorize
+    uniques, codes = safe_sort(
+                     ^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1608, in safe_sort
+    ordered = _sort_mixed(values)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1667, in _sort_mixed
+    num_argsort = np.argsort(values[num_pos])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<__array_function__ internals>", line 200, in argsort
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 1146, in argsort
+    return _wrapfunc(a, 'argsort', axis=axis, kind=kind, order=order)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 66, in _wrapfunc
+    return _wrapit(obj, method, *args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 43, in _wrapit
+    result = getattr(asarray(obj), method)(*args, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\Desktop\Minor project\Major-1\backend\update_daily_data.py", line 251, in <module>
+    success = update_stock_data_daily()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\Desktop\Minor project\Major-1\backend\update_daily_data.py", line 196, in update_stock_data_daily
+    combined_df = combined_df.sort_values(['Symbol', 'Date'])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\frame.py", line 6938, in sort_values
+    indexer = lexsort_indexer(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\sorting.py", line 373, in lexsort_indexer
+    cat = Categorical(k, ordered=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\arrays\categorical.py", line 455, in __init__
+    raise TypeError(
+TypeError: 'values' is not ordered, please explicitly specify the categories order by passing in a categories argument.
+
+2025-10-28 22:07:30,433 - INFO - ====================================================================================================
+2025-10-28 22:07:30,434 - INFO - DAILY STOCK DATA UPDATE - NSE INDIA IT SECTOR
+2025-10-28 22:07:30,434 - INFO - ====================================================================================================
+2025-10-28 22:07:30,434 - INFO - Update Time: 2025-10-28 10:07:30 PM IST
+2025-10-28 22:07:30,434 - INFO - Today's Date: 2025-10-28
+2025-10-28 22:07:30,434 - INFO - Day of Week: Tuesday
+2025-10-28 22:07:30,490 - INFO - 
+2025-10-28 22:07:30,578 - INFO - 
+================================================================================
+2025-10-28 22:07:30,580 - INFO - ================================================================================
+2025-10-28 22:07:39,410 - INFO - 
+================================================================================
+2025-10-28 22:07:39,410 - INFO - ================================================================================
+2025-10-28 22:07:40,634 - INFO - 
+================================================================================
+2025-10-28 22:07:40,637 - INFO - ================================================================================
+2025-10-28 22:07:41,875 - INFO - 
+================================================================================
+2025-10-28 22:07:41,878 - INFO - ================================================================================
+2025-10-28 22:07:43,084 - INFO - 
+================================================================================
+2025-10-28 22:07:43,087 - INFO - ================================================================================
+2025-10-28 22:07:44,267 - INFO - 
+====================================================================================================
+2025-10-28 22:07:44,267 - INFO - TODAY'S DATA STATUS (2025-10-28)
+2025-10-28 22:07:44,267 - INFO - ====================================================================================================
+2025-10-28 22:07:44,267 - INFO - Symbols with today's data: 5/5
+2025-10-28 22:07:44,271 - INFO - 
+====================================================================================================
+2025-10-28 22:07:44,271 - INFO - UPDATING CSV FILE
+2025-10-28 22:07:44,271 - INFO - ====================================================================================================
+2025-10-28 22:07:44,516 - ERROR - Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1596, in safe_sort
+    sorter = values.argsort()
+             ^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 57, in _wrapfunc
+    return bound(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\arrays\categorical.py", line 449, in __init__
+    codes, categories = factorize(values, sort=True)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 802, in factorize
+    uniques, codes = safe_sort(
+                     ^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1608, in safe_sort
+    ordered = _sort_mixed(values)
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\algorithms.py", line 1667, in _sort_mixed
+    num_argsort = np.argsort(values[num_pos])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<__array_function__ internals>", line 200, in argsort
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 1146, in argsort
+    return _wrapfunc(a, 'argsort', axis=axis, kind=kind, order=order)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 66, in _wrapfunc
+    return _wrapit(obj, method, *args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\numpy\core\fromnumeric.py", line 43, in _wrapit
+    result = getattr(asarray(obj), method)(*args, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "timestamps.pyx", line 388, in pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+TypeError: Cannot compare tz-naive and tz-aware timestamps
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rithu\Desktop\Minor project\Major-1\backend\update_daily_data.py", line 251, in <module>
+    success = update_stock_data_daily()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\Desktop\Minor project\Major-1\backend\update_daily_data.py", line 196, in update_stock_data_daily
+    combined_df = combined_df.sort_values(['Symbol', 'Date'])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\frame.py", line 6938, in sort_values
+    indexer = lexsort_indexer(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\sorting.py", line 373, in lexsort_indexer
+    cat = Categorical(k, ordered=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rithu\stock\Lib\site-packages\pandas\core\arrays\categorical.py", line 455, in __init__
+    raise TypeError(
+TypeError: 'values' is not ordered, please explicitly specify the categories order by passing in a categories argument.
+

@@ -1,0 +1,249 @@
+/* App.css */
+@import '~antd/dist/reset.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+}
+
+.logo h2 {
+  color: white;
+  margin: 0;
+  font-size: 20px;
+}
+
+.site-header {
+  background: white;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #1890ff;
+}
+
+.company-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.company-dropdown {
+  padding: 8px 16px;
+  border: 2px solid #1890ff;
+  border-radius: 6px;
+  font-size: 16px;
+  background: white;
+  color: #1890ff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.company-dropdown:hover {
+  background: #1890ff;
+  color: white;
+}
+
+.site-content {
+  margin: 24px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  min-height: 400px;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+.welcome-card {
+  background: linear-gradient(135deg, #1890ff 0%, #722ed1 100%);
+  color: white;
+  border-radius: 12px;
+}
+
+.welcome-card h2 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.welcome-card p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+}
+
+.stock-card {
+  border-radius: 12px;
+  transition: all 0.3s;
+  height: 100%;
+}
+
+.stock-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.stock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.stock-header h3 {
+  margin: 0;
+  color: #1890ff;
+  font-size: 18px;
+}
+
+.confidence-meter {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.confidence-meter span {
+  display: block;
+  margin-bottom: 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+.portfolio-card {
+  border-radius: 12px;
+  background: white;
+}
+
+.portfolio-card .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 12px 12px 0 0;
+}
+
+.portfolio-card .ant-card-head-title {
+  color: white;
+}
+
+.portfolio-allocation {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.portfolio-allocation h4 {
+  margin-bottom: 15px;
+  color: #1890ff;
+}
+
+.allocation-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.allocation-item:hover {
+  background: #e6f7ff;
+  transform: translateX(5px);
+}
+
+.prediction-panel {
+  padding: 20px;
+}
+
+.prediction-chart {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.insights-container {
+  display: grid;
+  gap: 20px;
+}
+
+.insight-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.insight-card h3 {
+  color: #1890ff;
+  margin-bottom: 15px;
+}
+
+.risk-indicator {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.risk-low {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.risk-medium {
+  background: #fff7e6;
+  color: #faad14;
+}
+
+.risk-high {
+  background: #fff1f0;
+  color: #f5222d;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    padding: 16px;
+    height: auto;
+  }
+  
+  .site-header h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .site-content {
+    margin: 12px;
+    padding: 12px;
+  }
+}

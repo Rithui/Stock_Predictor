@@ -1,0 +1,126 @@
+2025-10-28 22:40:36,755 - INFO - Process started: 2025-10-28 22:40:36 IST
+2025-10-28 22:40:36,756 - INFO - ======================================================================
+2025-10-28 22:40:36,756 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 22:40:36,756 - INFO - ======================================================================
+2025-10-28 22:40:36,757 - INFO - Update started at: 2025-10-28 22:40:36 IST
+2025-10-28 22:40:36,757 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 22:40:36,827 - INFO - Backup created: backup_20251028_224036.csv
+2025-10-28 22:40:36,837 - INFO - Latest date in existing data: 2025-10-09
+2025-10-28 22:40:36,837 - INFO - Fetching data: 2025-10-10 to 2025-10-28
+2025-10-28 22:40:36,837 - INFO - ----------------------------------------------------------------------
+2025-10-28 22:40:36,837 - INFO - Fetching: Wipro Limited (WIPRO.NS)
+2025-10-28 22:40:38,904 - INFO -   SUCCESS: 12 records fetched
+2025-10-28 22:40:38,904 - INFO - Fetching: Infosys Limited (INFY.NS)
+2025-10-28 22:40:39,162 - INFO -   SUCCESS: 12 records fetched
+2025-10-28 22:40:39,163 - INFO - Fetching: Tech Mahindra Limited (TECHM.NS)
+2025-10-28 22:40:39,345 - INFO -   SUCCESS: 12 records fetched
+2025-10-28 22:40:39,345 - INFO - Fetching: Tata Consultancy Services (TCS.NS)
+2025-10-28 22:40:39,851 - INFO -   SUCCESS: 12 records fetched
+2025-10-28 22:40:39,851 - INFO - Fetching: HCL Technologies Limited (HCLTECH.NS)
+2025-10-28 22:40:40,124 - INFO -   SUCCESS: 12 records fetched
+2025-10-28 22:40:40,124 - INFO - ----------------------------------------------------------------------
+2025-10-28 22:40:40,124 - INFO - Fetch Summary: 5 successful, 0 failed
+2025-10-28 22:40:40,138 - INFO - Total new records: 60
+2025-10-28 22:40:40,165 - INFO - Calculating technical indicators...
+2025-10-28 22:40:40,367 - INFO - Data saved to: indian_it_sector_historical_data.csv
+2025-10-28 22:40:40,367 - INFO - Data saved to: processed_stock_data.csv
+2025-10-28 22:40:40,368 - INFO - Total records in database: 4730
+2025-10-28 22:40:40,372 - ERROR - CRITICAL ERROR: 'Company_Name'
+2025-10-28 22:40:40,473 - ERROR - FAILED: Update process encountered errors
+2025-10-28 22:40:40,474 - INFO - Process ended: 2025-10-28 22:40:40 IST
+2025-10-28 22:52:01,011 - INFO - Process started: 2025-10-28 22:52:01 IST
+2025-10-28 22:52:01,011 - INFO - ======================================================================
+2025-10-28 22:52:01,011 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 22:52:01,011 - INFO - ======================================================================
+2025-10-28 22:52:01,022 - INFO - Update started at: 2025-10-28 22:52:01 IST
+2025-10-28 22:52:01,022 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 22:52:01,127 - INFO - Backup created: backup_20251028_225201.csv
+2025-10-28 22:52:01,128 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 22:52:01,128 - INFO - Existing records: 4730
+2025-10-28 22:52:01,128 - INFO - Data is already up to date!
+2025-10-28 22:52:01,132 - INFO - SUCCESS: Update completed in 0.12 seconds
+2025-10-28 22:52:01,132 - INFO - Process ended: 2025-10-28 22:52:01 IST
+2025-10-28 22:58:56,886 - INFO - Process started: 2025-10-28 22:58:56 IST
+2025-10-28 22:58:56,886 - INFO - ======================================================================
+2025-10-28 22:58:56,886 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 22:58:56,886 - INFO - ======================================================================
+2025-10-28 22:58:56,886 - INFO - Update started at: 2025-10-28 22:58:56 IST
+2025-10-28 22:58:56,886 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 22:58:57,012 - INFO - Backup created: backup_20251028_225856.csv
+2025-10-28 22:58:57,012 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 22:58:57,012 - INFO - Existing records: 4730
+2025-10-28 22:58:57,012 - INFO - Data is already up to date!
+2025-10-28 22:58:57,020 - INFO - SUCCESS: Update completed in 0.13 seconds
+2025-10-28 22:58:57,020 - INFO - Process ended: 2025-10-28 22:58:57 IST
+2025-10-28 22:59:26,792 - INFO - Process started: 2025-10-28 22:59:26 IST
+2025-10-28 22:59:26,792 - INFO - ======================================================================
+2025-10-28 22:59:26,792 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 22:59:26,792 - INFO - ======================================================================
+2025-10-28 22:59:26,792 - INFO - Update started at: 2025-10-28 22:59:26 IST
+2025-10-28 22:59:26,792 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 22:59:26,884 - INFO - Backup created: backup_20251028_225926.csv
+2025-10-28 22:59:26,884 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 22:59:26,884 - INFO - Existing records: 4730
+2025-10-28 22:59:26,884 - INFO - Data is already up to date!
+2025-10-28 22:59:26,902 - INFO - SUCCESS: Update completed in 0.11 seconds
+2025-10-28 22:59:26,902 - INFO - Process ended: 2025-10-28 22:59:26 IST
+2025-10-28 23:03:42,585 - INFO - Process started: 2025-10-28 23:03:42 IST
+2025-10-28 23:03:42,585 - INFO - ======================================================================
+2025-10-28 23:03:42,585 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 23:03:42,585 - INFO - ======================================================================
+2025-10-28 23:03:42,585 - INFO - Update started at: 2025-10-28 23:03:42 IST
+2025-10-28 23:03:42,585 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 23:03:42,710 - INFO - Backup created: backup_20251028_230342.csv
+2025-10-28 23:03:42,710 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 23:03:42,710 - INFO - Existing records: 4730
+2025-10-28 23:03:42,711 - INFO - Data is already up to date!
+2025-10-28 23:03:42,722 - INFO - SUCCESS: Update completed in 0.14 seconds
+2025-10-28 23:03:42,723 - INFO - Process ended: 2025-10-28 23:03:42 IST
+2025-10-28 23:06:42,106 - INFO - Process started: 2025-10-28 23:06:42 IST
+2025-10-28 23:06:42,106 - INFO - ======================================================================
+2025-10-28 23:06:42,107 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 23:06:42,107 - INFO - ======================================================================
+2025-10-28 23:06:42,107 - INFO - Update started at: 2025-10-28 23:06:42 IST
+2025-10-28 23:06:42,107 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 23:06:42,189 - INFO - Backup created: backup_20251028_230642.csv
+2025-10-28 23:06:42,189 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 23:06:42,189 - INFO - Existing records: 4730
+2025-10-28 23:06:42,189 - INFO - Data is already up to date!
+2025-10-28 23:06:42,205 - INFO - SUCCESS: Update completed in 0.10 seconds
+2025-10-28 23:06:42,205 - INFO - Process ended: 2025-10-28 23:06:42 IST
+2025-10-28 23:12:45,406 - INFO - Process started: 2025-10-28 23:12:45 IST
+2025-10-28 23:12:45,406 - INFO - ======================================================================
+2025-10-28 23:12:45,406 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 23:12:45,406 - INFO - ======================================================================
+2025-10-28 23:12:45,406 - INFO - Update started at: 2025-10-28 23:12:45 IST
+2025-10-28 23:12:45,406 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 23:12:45,609 - INFO - Backup created: backup_20251028_231245.csv
+2025-10-28 23:12:45,609 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 23:12:45,610 - INFO - Existing records: 4730
+2025-10-28 23:12:45,610 - INFO - Data is already up to date!
+2025-10-28 23:12:45,626 - INFO - SUCCESS: Update completed in 0.22 seconds
+2025-10-28 23:12:45,626 - INFO - Process ended: 2025-10-28 23:12:45 IST
+2025-10-28 23:25:21,705 - INFO - Process started: 2025-10-28 23:25:21 IST
+2025-10-28 23:25:21,705 - INFO - ======================================================================
+2025-10-28 23:25:21,705 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 23:25:21,705 - INFO - ======================================================================
+2025-10-28 23:25:21,706 - INFO - Update started at: 2025-10-28 23:25:21 IST
+2025-10-28 23:25:21,706 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 23:25:21,855 - INFO - Backup created: backup_20251028_232521.csv
+2025-10-28 23:25:21,855 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 23:25:21,855 - INFO - Existing records: 4730
+2025-10-28 23:25:21,855 - INFO - Data is already up to date!
+2025-10-28 23:25:21,871 - INFO - SUCCESS: Update completed in 0.17 seconds
+2025-10-28 23:25:21,871 - INFO - Process ended: 2025-10-28 23:25:21 IST
+2025-10-28 23:31:33,862 - INFO - Process started: 2025-10-28 23:31:33 IST
+2025-10-28 23:31:33,862 - INFO - ======================================================================
+2025-10-28 23:31:33,862 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 23:31:33,862 - INFO - ======================================================================
+2025-10-28 23:31:33,862 - INFO - Update started at: 2025-10-28 23:31:33 IST
+2025-10-28 23:31:33,862 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 23:31:34,061 - INFO - Backup created: backup_20251028_233133.csv
+2025-10-28 23:31:34,061 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 23:31:34,061 - INFO - Existing records: 4730
+2025-10-28 23:31:34,061 - INFO - Data is already up to date!
+2025-10-28 23:31:34,090 - INFO - SUCCESS: Update completed in 0.23 seconds
+2025-10-28 23:31:34,090 - INFO - Process ended: 2025-10-28 23:31:34 IST

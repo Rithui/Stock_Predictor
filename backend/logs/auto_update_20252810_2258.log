@@ -1,0 +1,63 @@
+================================================================ 
+Auto Update Started 
+Date: 28-10-2025 
+Time: 22:58:55.96 
+================================================================ 
+ 
+Running stock data update... 
+
+================================================================================
+                INDIAN IT STOCK PREDICTION - DATA UPDATE SYSTEM                 
+================================================================================
+
+2025-10-28 22:58:56,886 - INFO - Process started: 2025-10-28 22:58:56 IST
+2025-10-28 22:58:56,886 - INFO - ======================================================================
+2025-10-28 22:58:56,886 - INFO - INDIAN IT STOCK DATA UPDATE - DAILY AUTOMATION
+2025-10-28 22:58:56,886 - INFO - ======================================================================
+2025-10-28 22:58:56,886 - INFO - Update started at: 2025-10-28 22:58:56 IST
+2025-10-28 22:58:56,886 - INFO - Loading existing data from: C:\Users\rithu\Desktop\Minor project\Major-1\backend\data\indian_it_sector_historical_data.csv
+2025-10-28 22:58:57,012 - INFO - Backup created: backup_20251028_225856.csv
+2025-10-28 22:58:57,012 - INFO - Latest date in existing data: 2025-10-28
+2025-10-28 22:58:57,012 - INFO - Existing records: 4730
+2025-10-28 22:58:57,012 - INFO - Data is already up to date!
+
+================================================================================
+                     UPDATE SUMMARY - INDIAN IT STOCK DATA                      
+================================================================================
+
+Update Time: 2025-10-28 22:58:57 IST
+Total Records: 4730
+Date Range: 2022-01-03 to 2025-10-28
+Companies Tracked: 5
+
+No new records added (data is up to date)
+
+--------------------------------------------------------------------------------
+Company                        Symbol          Records    Latest Price    Change %
+--------------------------------------------------------------------------------
+HCL Technologies Limited       HCLTECH.NS      946        INR   1522.10   -0.74%
+Infosys Limited                INFY.NS         946        INR   1500.20   -0.29%
+Tata Consultancy Services      TCS.NS          946        INR   3057.90   -0.88%
+Tech Mahindra Limited          TECHM.NS        946        INR   1447.40   -1.05%
+Wipro Limited                  WIPRO.NS        946        INR    242.38   -0.63%
+
+--------------------------------------------------------------------------------
+TECHNICAL INDICATORS STATUS:
+HCL Technologies Lim | RSI: 75.88    | MA(20): INR 1467.81
+Infosys Limited      | RSI: 58.82    | MA(20): INR 1468.57
+Tata Consultancy Ser | RSI: 60.10    | MA(20): INR 2991.79
+Tech Mahindra Limite | RSI: 52.50    | MA(20): INR 1440.61
+Wipro Limited        | RSI: 48.47    | MA(20): INR 244.11
+================================================================================
+
+2025-10-28 22:58:57,020 - INFO - SUCCESS: Update completed in 0.13 seconds
+
+[SUCCESS] Data update completed successfully!
+Duration: 0.13 seconds
+2025-10-28 22:58:57,020 - INFO - Process ended: 2025-10-28 22:58:57 IST
+SUCCESS: Update completed successfully 
+ 
+================================================================ 
+Auto Update Completed 
+Time: 22:58:57.21 
+================================================================ 
